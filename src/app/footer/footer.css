@@ -1,0 +1,38 @@
+/* 🌌 Footer Background */
+.footer-section {
+  background: linear-gradient(135deg, #141e30, #243b55);
+  color: white;
+}
+
+/* 🔗 Links */
+.footer-link {
+  text-decoration: none;
+  color: #ccc;
+  transition: 0.3s;
+  display: inline-block;
+  margin-bottom: 6px;
+}
+
+.footer-link:hover {
+  color: #ffc107;
+  transform: translateX(5px);
+}
+
+/* 🌐 Social Icons */
+.footer-social {
+  font-size: 20px;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.footer-social:hover {
+  color: #ffc107;
+  transform: scale(1.2);
+}
+
+/* ✨ Heading */
+.footer-section h5,
+.footer-section h6 {
+  letter-spacing: 1px;
+}

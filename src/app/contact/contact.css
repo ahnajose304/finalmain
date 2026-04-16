@@ -1,0 +1,79 @@
+/* 🌟 Page Background (lighter for readability) */
+body {
+  background: #f8fafc;   /* light background */
+  color: #1e293b;        /* dark text */
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* 🏷 Title */
+.section-title {
+  font-size: 34px;
+  color: #0f172a;
+  font-weight: 700;
+}
+
+/* 🧊 Card */
+.contact-card {
+  background: #ffffff;   /* white card */
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* 🧾 Inputs */
+.input-box {
+  border-radius: 8px;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #0f172a;
+}
+
+/* Placeholder */
+.input-box::placeholder {
+  color: #64748b;
+}
+
+/* Focus */
+.input-box:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 5px rgba(37, 99, 235, 0.3);
+  outline: none;
+}
+
+/* 🔘 Button */
+.btn-main {
+  background: #2563eb;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  color: #ffffff;
+  transition: 0.3s;
+}
+
+.btn-main:hover {
+  background: #1d4ed8;
+}
+
+/* 📄 Text clarity */
+p {
+  color: #334155;
+}
+
+/* Divider */
+hr {
+  border-color: #e2e8f0;
+}
+
+/* 🌐 Social Icons */
+.social-icon {
+  font-size: 20px;
+  color: #475569;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.social-icon:hover {
+  color: #2563eb;
+}

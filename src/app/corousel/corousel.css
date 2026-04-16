@@ -1,0 +1,39 @@
+/* 📸 Image Styling */
+.carousel-img {
+  height: 520px;
+  object-fit: cover;
+  filter: brightness(60%);
+}
+
+/* 🧊 Caption Styling */
+.custom-caption {
+  bottom: 20%;
+  text-align: left;
+  left: 10%;
+  right: 10%;
+}
+
+/* Title */
+.custom-caption h1 {
+  font-size: 48px;
+  color: #fff;
+}
+
+/* Subtitle */
+.custom-caption p {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: #ddd;
+}
+
+/* Button */
+.custom-caption .btn {
+  border-radius: 30px;
+  padding: 10px 25px;
+  font-weight: bold;
+}
+
+/* 🔥 Animation */
+.carousel-item {
+  transition: transform 1s ease, opacity 1s ease;
+}

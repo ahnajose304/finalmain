@@ -1,0 +1,56 @@
+/* 🌌 Navbar Background (same as footer) */
+.navbar {
+  background: linear-gradient(135deg, #141e30, #243b55);
+  backdrop-filter: blur(8px);
+}
+
+/* 🔥 Brand */
+.navbar-brand {
+  color: #ffc107 !important;
+  transition: 0.3s;
+}
+
+.navbar-brand:hover {
+  color: #ffca2c !important;
+  transform: scale(1.05);
+}
+
+/* 🔗 Nav Links */
+.nav-link {
+  color: #e2e8f0 !important;
+  font-size: 15px;
+  position: relative;
+  transition: 0.3s;
+}
+
+/* ✨ Hover Effect */
+.nav-link:hover {
+  color: #ffc107 !important;
+}
+
+/* 🔽 Underline Animation */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: #ffc107;
+  transition: 0.3s;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* 📱 Toggle Button Fix */
+.navbar-toggler {
+  border: none;
+  outline: none;
+}
+
+/* 🧊 Shadow */
+.navbar {
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}

@@ -1,0 +1,44 @@
+/* Image wrapper */
+.img-wrapper {
+  padding: 10px;
+}
+
+.img-wrapper img {
+  max-height: 320px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Card */
+.details-card {
+  background: #ffffff;
+  border-radius: 10px;
+  border: 1px solid #eee;
+}
+
+/* Price */
+.price {
+  font-size: 18px;
+  font-weight: 600;
+  color: #198754; /* Bootstrap green */
+}
+
+/* Rating */
+.rating {
+  font-size: 16px;
+  color: #f59e0b;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #0d6efd;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #0b5ed7;
+}
+
+.btn-outline-secondary:hover {
+  background-color: #f1f1f1;
+}
